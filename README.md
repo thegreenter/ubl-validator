@@ -3,7 +3,7 @@
 [![Github Actions](https://github.com/thegreenter/ubl-validator/workflows/CI/badge.svg)](https://github.com/thegreenter/ubl-validator/actions)
 [![Coverage Status](https://img.shields.io/coveralls/thegreenter/ubl-validator.svg?label=coverage&style=flat-square&branch=master)](https://coveralls.io/github/thegreenter/ubl-validator?branch=master)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/b92d9ea802fd430fa2c4895ff2cd04e7)](https://www.codacy.com/gh/thegreenter/ubl-validator?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=thegreenter/ubl-validator&amp;utm_campaign=Badge_Grade)
-![Mutation Badge](https://badge.stryker-mutator.io/github.com/thegreenter/ubl-validator/master)  
+[![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Fthegreenter%2Fubl-validator%2Fmaster)](https://dashboard.stryker-mutator.io/reports/github.com/thegreenter/ubl-validator/master)  
 [OASIS](https://www.oasis-open.org/committees/ubl/) Universal Business Language (UBL) Schema Validator.
 
 ## Requirements
