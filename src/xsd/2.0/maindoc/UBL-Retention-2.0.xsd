@@ -32,6 +32,7 @@
 			<xsd:element ref="sac:SUNATRetentionPercent"/>
 			<xsd:element ref="cbc:Note" minOccurs="0" maxOccurs="1"/>
 			<xsd:element ref="cbc:TotalInvoiceAmount"/>
+			<xsd:element ref="cbc:PayableRoundingAmount" minOccurs="0" maxOccurs="1"/>
 			<!--<xsd:element ref="cbc:TotalPaid"/>-->
 			<xsd:element ref="sac:SUNATTotalPaid"/>
 			<xsd:element ref="sac:SUNATRetentionDocumentReference" maxOccurs="unbounded"/>

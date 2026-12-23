@@ -33,6 +33,7 @@
 			<xsd:element ref="sac:SUNATPerceptionPercent"/>
 			<xsd:element ref="cbc:Note" minOccurs="0" maxOccurs="1"/>
 			<xsd:element ref="cbc:TotalInvoiceAmount"/>
+			<xsd:element ref="cbc:PayableRoundingAmount" minOccurs="0" maxOccurs="1"/>
 			<xsd:element ref="sac:SUNATTotalCashed"/>
 			<xsd:element ref="sac:SUNATPerceptionDocumentReference" maxOccurs="unbounded"/>
 		</xsd:sequence>

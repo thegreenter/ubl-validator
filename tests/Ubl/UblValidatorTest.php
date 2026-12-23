@@ -86,6 +86,30 @@ class UblValidatorTest extends TestCase
         $this->assertNotEmpty($this->validator->getError());
     }
 
+    /**
+     * @param string $filename
+     */
+    #[DataProvider('providerRoundingDocs')]
+    public function testPayableRoundingAmountIsUnique($filename): void
+    {
+        $doc = new \DOMDocument();
+        $doc->load(__DIR__.'/../Resources/2.0/'.$filename);
+        $rounding = $doc->getElementsByTagNameNS('*', 'PayableRoundingAmount')->item(0);
+        $this->assertNotNull($rounding);
+        $rounding->parentNode->insertBefore($rounding->cloneNode(true), $rounding);
+
+        $this->assertFalse($this->validator->isValid($doc));
+        $this->assertStringContainsString('PayableRoundingAmount', $this->validator->getError());
+    }
+
+    public static function providerRoundingDocs(): array
+    {
+        return [
+            'retention' => ['20000000001-20-R001-2.xml'],
+            'perception' => ['20000000001-40-P001-2.xml'],
+        ];
+    }
+
     public static function providerInvalidXml(): array
     {
         return [
