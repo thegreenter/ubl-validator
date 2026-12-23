@@ -19,7 +19,7 @@ class UblPathResolver implements PathResolverInterface
     const FILE_FORMAT = 'UBL-%s-%s.xsd';
 
     /**
-     * UBL Version.
+     * Fixed UBL version, if empty it is resolved from each document.
      *
      * @var string
      */
@@ -54,26 +54,24 @@ class UblPathResolver implements PathResolverInterface
     function getPath(DOMDocument $document)
     {
         $name = $document->documentElement->localName;
-        if (empty($this->version)) {
-            $this->loadVersion($document);
-        }
-        $path = $this->getFullPath($name);
+        $version = empty($this->version) ? $this->resolveVersion($document) : $this->version;
+        $path = $this->getFullPath($name, $version);
 
         return $path;
     }
 
-    private function getFullPath($name)
+    private function getFullPath($name, $version)
     {
-        $filename = sprintf(self::FILE_FORMAT, $name, $this->version);
-        $path = join(DIRECTORY_SEPARATOR, [$this->baseDirectory, $this->version, 'maindoc', $filename]);
+        $filename = sprintf(self::FILE_FORMAT, $name, $version);
+        $path = join(DIRECTORY_SEPARATOR, [$this->baseDirectory, $version, 'maindoc', $filename]);
 
         return $path;
     }
 
-    private function loadVersion(DOMDocument $document)
+    private function resolveVersion(DOMDocument $document)
     {
         if (!$this->versionResolver) $this->versionResolver = new UblVersionResolver();
 
-        $this->version = $this->versionResolver->getVersion($document);
+        return $this->versionResolver->getVersion($document);
     }
 }

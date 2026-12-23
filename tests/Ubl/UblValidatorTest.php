@@ -39,6 +39,21 @@ class UblValidatorTest extends \PHPUnit_Framework_TestCase
         $this->assertTrue($result);
     }
 
+    public function testReuseWithDifferentVersions()
+    {
+        $files = [
+            '2.1/20200464529-01-F001-697.xml',
+            '2.0/20000000001-01-F001-00000003.xml',
+            '2.1/20200464529-01-F001-697.xml',
+        ];
+
+        foreach ($files as $file) {
+            $content = file_get_contents(__DIR__.'/../Resources/'.$file);
+
+            $this->assertTrue($this->validator->isValid($content), $file);
+        }
+    }
+
     public function testNotFoundSchema()
     {
         $result = $this->validator->isValid('<root></root>');
