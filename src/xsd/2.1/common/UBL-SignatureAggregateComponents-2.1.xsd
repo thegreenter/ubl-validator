@@ -39,53 +39,12 @@
    <!-- ===== Type Definitions ===== -->
    <!-- ===== Aggregate Business Information Entity Type Definitions ===== -->
    <xsd:complexType name="SignatureInformationType">
-      <xsd:annotation>
-         <xsd:documentation>
-            <ccts:Component>
-               <ccts:ComponentType>ABIE</ccts:ComponentType>
-               <ccts:DictionaryEntryName>Signature Information. Details</ccts:DictionaryEntryName>
-               <ccts:Definition>This class captures a single signature and optionally associates to a signature in the document with the corresponding identifier.</ccts:Definition>
-               <ccts:ObjectClass>Signature Information</ccts:ObjectClass>
-            </ccts:Component>
-         </xsd:documentation>
-      </xsd:annotation>
       <xsd:sequence>
          <xsd:element ref="cbc:ID" minOccurs="0" maxOccurs="1">
-            <xsd:annotation>
-               <xsd:documentation>
-                  <ccts:Component>
-                     <ccts:ComponentType>BBIE</ccts:ComponentType>
-                     <ccts:DictionaryEntryName>Signature Information. Identifier</ccts:DictionaryEntryName>
-                     <ccts:Definition>This specifies the identifier of the signature distinguishing it from other signatures.</ccts:Definition>
-                     <ccts:Cardinality>0..1</ccts:Cardinality>
-                     <ccts:ObjectClass>Signature Information</ccts:ObjectClass>
-                     <ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-                     <ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-                     <ccts:DataType>Identifier. Type</ccts:DataType>
-                  </ccts:Component>
-               </xsd:documentation>
-            </xsd:annotation>
          </xsd:element>
          <xsd:element ref="sbc:ReferencedSignatureID" minOccurs="0" maxOccurs="1">
-            <xsd:annotation>
-               <xsd:documentation>
-                  <ccts:Component>
-                     <ccts:ComponentType>BBIE</ccts:ComponentType>
-                     <ccts:DictionaryEntryName>Signature Information. Referenced Signature Identifier. Identifier</ccts:DictionaryEntryName>
-                     <ccts:Definition>This associates this signature with the identifier of a signature business object in the document.</ccts:Definition>
-                     <ccts:Cardinality>0..1</ccts:Cardinality>
-                     <ccts:ObjectClass>Signature Information</ccts:ObjectClass>
-                     <ccts:PropertyTerm>Referenced Signature Identifier</ccts:PropertyTerm>
-                     <ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-                     <ccts:DataType>Identifier. Type</ccts:DataType>
-                  </ccts:Component>
-               </xsd:documentation>
-            </xsd:annotation>
          </xsd:element>
          <xsd:element ref="ds:Signature" minOccurs="0" maxOccurs="1">
-           <xsd:annotation>
-               <xsd:documentation>This is a single digital signature as defined by the W3C specification.</xsd:documentation>
-           </xsd:annotation>
          </xsd:element>
           </xsd:sequence>
    </xsd:complexType>

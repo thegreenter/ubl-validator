@@ -23,32 +23,8 @@
    <!-- ===== Type Definitions ===== -->
    <!-- ===== Aggregate Business Information Entity Type Definitions ===== -->
    <xsd:complexType name="UBLDocumentSignaturesType">
-      <xsd:annotation>
-         <xsd:documentation>
-            <ccts:Component>
-               <ccts:ComponentType>ABIE</ccts:ComponentType>
-               <ccts:DictionaryEntryName>UBL Document Signatures. Details</ccts:DictionaryEntryName>
-               <ccts:Definition>This class collects all signature information for a document.</ccts:Definition>
-               <ccts:ObjectClass>UBL Document Signatures</ccts:ObjectClass>
-            </ccts:Component>
-         </xsd:documentation>
-      </xsd:annotation>
       <xsd:sequence>
          <xsd:element ref="sac:SignatureInformation" minOccurs="1" maxOccurs="unbounded">
-            <xsd:annotation>
-               <xsd:documentation>
-                  <ccts:Component>
-                     <ccts:ComponentType>ASBIE</ccts:ComponentType>
-                     <ccts:DictionaryEntryName>UBL Document Signatures. Signature Information</ccts:DictionaryEntryName>
-                     <ccts:Definition>Each of these is scaffolding for a single digital signature.</ccts:Definition>
-                     <ccts:Cardinality>1..n</ccts:Cardinality>
-                     <ccts:ObjectClass>UBL Document Signatures</ccts:ObjectClass>
-                     <ccts:PropertyTerm>Signature Information</ccts:PropertyTerm>
-                     <ccts:AssociatedObjectClass>Signature Information</ccts:AssociatedObjectClass>
-                     <ccts:RepresentationTerm>Signature Information</ccts:RepresentationTerm>
-                  </ccts:Component>
-               </xsd:documentation>
-            </xsd:annotation>
          </xsd:element>
       </xsd:sequence>
    </xsd:complexType>

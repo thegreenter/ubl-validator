@@ -13,11 +13,6 @@
 	<xsd:complexType name="ExtensionContentType">
 		<xsd:sequence>
 			<xsd:any namespace="##any" processContents="skip" minOccurs="0">
-				<xsd:annotation>
-					<xsd:documentation>
-            The definition of the extension content.
-          </xsd:documentation>
-				</xsd:annotation>
 			</xsd:any> 
 		</xsd:sequence>
 	</xsd:complexType>
