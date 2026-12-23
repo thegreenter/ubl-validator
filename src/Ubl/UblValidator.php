@@ -88,12 +88,7 @@ class UblValidator implements UblValidatorInterface
      */
     private function getErrorMessage(array $errors): string
     {
-        $lines = [];
-        foreach ($errors as $error) {
-            $lines[] = (string) $error;
-        }
-
-        return join(PHP_EOL, $lines);
+        return join(PHP_EOL, $errors);
     }
 
     private function checkDependencies(): void

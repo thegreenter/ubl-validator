@@ -52,6 +52,22 @@ class SchemaValidatorTest extends TestCase
         }
     }
 
+    public function testClearLibxmlErrors(): void
+    {
+        $doc = new \DOMDocument();
+        $doc->loadXML('<root></root>');
+        $previous = libxml_use_internal_errors(true);
+
+        try {
+            $this->validator->validate($doc, __DIR__.'/../../src/xsd/2.1/maindoc/UBL-Invoice-2.1.xsd');
+
+            $this->assertEmpty(libxml_get_errors());
+        } finally {
+            libxml_clear_errors();
+            libxml_use_internal_errors($previous);
+        }
+    }
+
     public function testFailValidate(): void
     {
         $xsd = __DIR__.'/../../src/xsd/2.1/maindoc/UBL-Invoice-2.1.xsd';

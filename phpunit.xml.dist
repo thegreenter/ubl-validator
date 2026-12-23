@@ -4,6 +4,7 @@
         bootstrap="vendor/autoload.php"
         cacheDirectory="build/phpunit"
         colors="true"
+        failOnDeprecation="true"
         stopOnFailure="true">
 	<testsuites>
 		<testsuite name="Unit Tests">
