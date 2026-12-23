@@ -13,8 +13,8 @@
         "summary": "summary.log",
         "json": "infection-log.json",
         "perMutator": "per-mutator.md",
-        "badge": {
-            "branch": "master"
+        "stryker": {
+            "badge": "master"
         }
     },
     "mutators": {
@@ -28,6 +28,5 @@
     },
     "testFramework":"phpunit",
     "bootstrap":"./vendor/autoload.php",
-    "initialTestsPhpOptions": "",
-    "testFrameworkOptions": "-vvv"
+    "initialTestsPhpOptions": ""
 }

@@ -10,21 +10,22 @@ namespace Tests\Greenter\Ubl\Resolver;
 
 use Greenter\Ubl\Resolver\UblPathResolver;
 use Greenter\Ubl\Resolver\VersionResolverInterface;
+use PHPUnit\Framework\TestCase;
 
-class UblPathResolverTest extends \PHPUnit_Framework_TestCase
+class UblPathResolverTest extends TestCase
 {
     /**
      * @var UblPathResolver
      */
     private $resolver;
 
-    protected function setUp()
+    protected function setUp(): void
     {
         $this->resolver = new UblPathResolver();
         $this->resolver->baseDirectory = '/';
     }
 
-    public function testFoundPathFixedVersion()
+    public function testFoundPathFixedVersion(): void
     {
         $file = __DIR__.'/../../Resources/2.1/20200464529-01-F001-697.xml';
         $doc = new \DOMDocument();
@@ -38,7 +39,7 @@ class UblPathResolverTest extends \PHPUnit_Framework_TestCase
         $this->assertStringEndsWith('UBL-Invoice-2.1.xsd', $path);
     }
 
-    public function testFoundPathAutoVersion()
+    public function testFoundPathAutoVersion(): void
     {
         $file = __DIR__.'/../../Resources/2.1/20200464529-01-F001-697.xml';
         $doc = new \DOMDocument();
@@ -50,7 +51,17 @@ class UblPathResolverTest extends \PHPUnit_Framework_TestCase
         $this->assertStringEndsWith('UBL-Invoice-2.1.xsd', $path);
     }
 
-    public function testVersionEmpty()
+    public function testDefaultBaseDirectory(): void
+    {
+        $doc = new \DOMDocument();
+        $doc->load(__DIR__.'/../../Resources/2.1/20200464529-01-F001-697.xml');
+
+        $path = (new UblPathResolver())->getPath($doc);
+
+        $this->assertFileExists($path);
+    }
+
+    public function testVersionEmpty(): void
     {
         $file = __DIR__.'/../../Resources/2.1/20200464529-01-F001-697.xml';
         $this->resolver->versionResolver = $this->getResolverVersionEmpty();

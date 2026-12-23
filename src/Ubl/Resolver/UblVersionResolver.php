@@ -22,7 +22,7 @@ class UblVersionResolver implements VersionResolverInterface
     /**
      * @var string
      */
-    private $rootNs;
+    private string $rootNs;
 
     /**
      * UBL Version resolver.
@@ -30,7 +30,7 @@ class UblVersionResolver implements VersionResolverInterface
      * @param DOMDocument $document
      * @return string
      */
-    public function getVersion(DOMDocument $document)
+    public function getVersion(DOMDocument $document): string
     {
         if (empty($document->documentElement)) {
             return '';
@@ -43,22 +43,22 @@ class UblVersionResolver implements VersionResolverInterface
         return $this->getSingleValue($xpath, 'cbc:UBLVersionID');
     }
 
-    private function setNs(DOMDocument $doc)
+    private function setNs(DOMDocument $doc): void
     {
         $docName = $doc->documentElement->localName;
 
         $this->rootNs = '/'. self::ROOT_PREFIX . ':' . $docName;
     }
 
-    private function getXpath(DOMDocument $doc)
+    private function getXpath(DOMDocument $doc): DOMXPath
     {
         $xpath = new DOMXPath($doc);
-        $xpath->registerNamespace(self::ROOT_PREFIX, $doc->documentElement->namespaceURI);
+        $xpath->registerNamespace(self::ROOT_PREFIX, (string) $doc->documentElement->namespaceURI);
 
         return $xpath;
     }
 
-    private function getSingleValue(DOMXPath $xpath, $query)
+    private function getSingleValue(DOMXPath $xpath, string $query): string
     {
         $nodes = $xpath->query($this->rootNs . '/' . $query);
         if ($nodes->length > 0) {

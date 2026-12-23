@@ -49,9 +49,9 @@ class UblPathResolver implements PathResolverInterface
      * Get Path XSD.
      *
      * @param DOMDocument $document
-     * @return string|null
+     * @return string
      */
-    function getPath(DOMDocument $document)
+    public function getPath(DOMDocument $document): string
     {
         $name = $document->documentElement->localName;
         $version = empty($this->version) ? $this->resolveVersion($document) : $this->version;
@@ -60,7 +60,7 @@ class UblPathResolver implements PathResolverInterface
         return $path;
     }
 
-    private function getFullPath($name, $version)
+    private function getFullPath(string $name, string $version): string
     {
         $filename = sprintf(self::FILE_FORMAT, $name, $version);
         $path = join(DIRECTORY_SEPARATOR, [$this->baseDirectory, $version, 'maindoc', $filename]);
@@ -68,7 +68,7 @@ class UblPathResolver implements PathResolverInterface
         return $path;
     }
 
-    private function resolveVersion(DOMDocument $document)
+    private function resolveVersion(DOMDocument $document): string
     {
         if (!$this->versionResolver) $this->versionResolver = new UblVersionResolver();
 

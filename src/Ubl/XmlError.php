@@ -38,7 +38,7 @@ class XmlError
      */
     public $line;
 
-    public function __toString()
+    public function __toString(): string
     {
         return "Code: {$this->code}, Line: {$this->line}, Column: {$this->column}, Message: {$this->message}";
     }

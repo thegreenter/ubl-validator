@@ -20,14 +20,14 @@ class SchemaValidator implements SchemaValidatorInterface
     /**
      * @var Generator
      */
-    private $errors;
+    private Generator $errors;
 
     /**
      * Get errors list.
      *
      * @return XmlError[]
      */
-    public function getErrors()
+    public function getErrors(): array
     {
         return iterator_to_array($this->errors);
     }
@@ -38,7 +38,7 @@ class SchemaValidator implements SchemaValidatorInterface
      *
      * @return bool
      */
-    public function validate(DOMDocument $document, $xsdPath)
+    public function validate(DOMDocument $document, $xsdPath): bool
     {
         $state = libxml_use_internal_errors(true);
         $result = $document->schemaValidate($xsdPath);
@@ -53,7 +53,7 @@ class SchemaValidator implements SchemaValidatorInterface
      *
      * @return Generator
      */
-    public function extractErrors()
+    public function extractErrors(): Generator
     {
         $xmlErrors = libxml_get_errors();
         $errors = $this->mapToErrors($xmlErrors);
@@ -67,7 +67,7 @@ class SchemaValidator implements SchemaValidatorInterface
      * @param LibXMLError[] $xmlErrors
      * @return Generator
      */
-    private function mapToErrors($xmlErrors)
+    private function mapToErrors(array $xmlErrors): Generator
     {
         foreach ($xmlErrors as $error) {
             $item = new XmlError();
