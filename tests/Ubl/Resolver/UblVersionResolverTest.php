@@ -10,20 +10,21 @@ namespace Tests\Greenter\Ubl\Resolver;
 
 
 use Greenter\Ubl\Resolver\UblVersionResolver;
+use PHPUnit\Framework\TestCase;
 
-class UblVersionResolverTest extends \PHPUnit_Framework_TestCase
+class UblVersionResolverTest extends TestCase
 {
     /**
      * @var UblVersionResolver
      */
     private $resolver;
 
-    protected function setUp()
+    protected function setUp(): void
     {
         $this->resolver = new UblVersionResolver();
     }
 
-    public function testSuccessValidate()
+    public function testSuccessValidate(): void
     {
         $path = __DIR__.'/../../Resources/2.1/20100454523-07-FC01-211.xml';
         $doc = new \DOMDocument();
@@ -34,7 +35,7 @@ class UblVersionResolverTest extends \PHPUnit_Framework_TestCase
         $this->assertEquals('2.1', $version);
     }
 
-    public function testSuccessValidateFromDoc()
+    public function testSuccessValidateFromDoc(): void
     {
         $path = __DIR__.'/../../Resources/2.1/20100454523-07-FC01-211.xml';
         $doc = new \DOMDocument();
@@ -45,7 +46,7 @@ class UblVersionResolverTest extends \PHPUnit_Framework_TestCase
         $this->assertEquals('2.1', $version);
     }
 
-    public function testNotFoundVersion()
+    public function testNotFoundVersion(): void
     {
         $xml = <<<XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -58,10 +59,9 @@ XML;
         $this->assertEmpty($version);
     }
 
-    public function testEmptyXML()
+    public function testEmptyXML(): void
     {
-        $xml = '';
-        $version = $this->resolver->getVersion($this->getDocFromXml($xml));
+        $version = $this->resolver->getVersion(new \DOMDocument());
 
         $this->assertEmpty($version);
     }

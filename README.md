@@ -6,6 +6,10 @@
 ![Mutation Badge](https://badge.stryker-mutator.io/github.com/thegreenter/ubl-validator/master)  
 [OASIS](https://www.oasis-open.org/committees/ubl/) Universal Business Language (UBL) Schema Validator.
 
+## Requirements
+- PHP 8.1 or later
+- Extensions: `dom`, `libxml`
+
 ## Install
 Via Composer from [packagist.org](https://packagist.org/packages/greenter/ubl-validator).
 ```bash

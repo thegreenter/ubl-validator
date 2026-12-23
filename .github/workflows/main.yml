@@ -9,9 +9,9 @@ jobs:
     strategy:
       max-parallel: 2
       matrix:
-        php-versions: ['5.6', '7.3']
+        php-versions: ['8.1', '8.2', '8.3', '8.4', '8.5']
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v5
       with:
         fetch-depth: 1
     - name: Setup PHP
@@ -19,22 +19,22 @@ jobs:
       with:
         php-version: ${{ matrix.php-versions }}
         extensions: dom
-        ini-values: xdebug.mode=coverage
+        coverage: xdebug
     - run: composer install
     - name: PHPUnit Tests
-      run: vendor/bin/phpunit
+      run: vendor/bin/phpunit --coverage-clover build/logs/clover.xml
     - name: Run Infection
       run: |
-        wget https://github.com/infection/infection/releases/download/0.17.0/infection.phar
+        wget https://github.com/infection/infection/releases/download/0.29.14/infection.phar
         chmod +x infection.phar
         ./infection.phar --min-msi=85 --threads=4
       env:
         INFECTION_BADGE_API_KEY: ${{ secrets.STRYKERAPIKEY }}
-      if: matrix.php-versions == '7.3'
+      if: matrix.php-versions == '8.3'
 #    - name: Upload coverage results to Coveralls
 #      env:
 #        COVERALLS_REPO_TOKEN: ${{ secrets.COVERALLSTOKEN }}
 #      run: |
 #        composer require twinh/php-coveralls
 #        php vendor/bin/php-coveralls --coverage_clover=build/logs/clover.xml -v
-#      if: matrix.php-versions == '7.3' && ${{ github.ref }} == 'refs/heads/master'
+#      if: matrix.php-versions == '8.3' && ${{ github.ref }} == 'refs/heads/master'

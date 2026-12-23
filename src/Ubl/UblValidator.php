@@ -20,22 +20,22 @@ class UblValidator implements UblValidatorInterface
     /**
      * @var string
      */
-    private $error;
+    private string $error = '';
     /**
      * @var PathResolverInterface
      */
-    public $pathResolver;
+    public ?PathResolverInterface $pathResolver = null;
     /**
      * @var SchemaValidatorInterface
      */
-    public $schemaValidator;
+    public ?SchemaValidatorInterface $schemaValidator = null;
 
     /**
      * Get last message error or warning.
      *
      * @return string
      */
-    public function getError()
+    public function getError(): string
     {
         return $this->error;
     }
@@ -45,7 +45,7 @@ class UblValidator implements UblValidatorInterface
      *
      * @return bool
      */
-    public function isValid($value)
+    public function isValid($value): bool
     {
         $this->checkDependencies();
         $doc = $this->getDocument($value);
@@ -66,14 +66,18 @@ class UblValidator implements UblValidatorInterface
         return $valid;
     }
 
-    private function getDocument($value)
+    private function getDocument($value): DOMDocument
     {
         if ($value instanceof DOMDocument) {
             return $value;
         }
 
         $doc = new DOMDocument();
-        @$doc->loadXML($value);
+        // Since PHP 8.0 loadXML() throws a ValueError if the source is empty.
+        $xml = (string) $value;
+        if ($xml !== '') {
+            @$doc->loadXML($xml);
+        }
 
         return $doc;
     }
@@ -82,17 +86,12 @@ class UblValidator implements UblValidatorInterface
      * @param XmlError[] $errors
      * @return string
      */
-    private function getErrorMessage($errors)
+    private function getErrorMessage(array $errors): string
     {
-        $lines = [];
-        foreach ($errors as $error) {
-            $lines[] = (string) $error;
-        }
-
-        return join(PHP_EOL, $lines);
+        return join(PHP_EOL, $errors);
     }
 
-    private function checkDependencies()
+    private function checkDependencies(): void
     {
         if (!$this->pathResolver) {
             $this->pathResolver = new UblPathResolver();
