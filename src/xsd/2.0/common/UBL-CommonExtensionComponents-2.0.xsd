@@ -16,131 +16,36 @@
 <xsd:include schemaLocation="UBL-ExtensionContentDatatype-2.0.xsd"/>
 <!-- ===== Aggregate Element and Type Declarations ===== -->
   <xsd:element name="UBLExtensions" type="UBLExtensionsType">
-    <xsd:annotation>
-      <xsd:documentation>
-        A container for all extensions present in the document.
-      </xsd:documentation>
-    </xsd:annotation>
   </xsd:element>
   <xsd:complexType name="UBLExtensionsType">
-    <xsd:annotation>
-      <xsd:documentation>
-        A container for all extensions present in the document.
-      </xsd:documentation>
-    </xsd:annotation>
     <xsd:sequence>
       <xsd:element ref="UBLExtension" minOccurs="1" maxOccurs="unbounded">
-        <xsd:annotation>
-          <xsd:documentation>
-            A single extension for private use.
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
     </xsd:sequence>
   </xsd:complexType>
   <xsd:element name="UBLExtension" type="UBLExtensionType">
-    <xsd:annotation>
-      <xsd:documentation>
-        A single extension for private use.
-      </xsd:documentation>
-    </xsd:annotation>
   </xsd:element>
   <xsd:complexType name="UBLExtensionType">
-    <xsd:annotation>
-      <xsd:documentation>
-        A single extension for private use.
-      </xsd:documentation>
-    </xsd:annotation>
     <xsd:sequence>
       <xsd:element ref="cbc:ID" minOccurs="0" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            <ccts:Component>
-              <ccts:ComponentType>BBIE</ccts:ComponentType>
-              <ccts:DictionaryEntryName>Extension. Identifier</ccts:DictionaryEntryName>
-              <ccts:Version/>
-              <ccts:Definition>An identifier for the Extension assigned by the creator of the extension.</ccts:Definition>
-              <ccts:Cardinality>0..1</ccts:Cardinality>
-              <ccts:ObjectClass>Extension</ccts:ObjectClass>
-              <ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-              <ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-              <ccts:DataType>Identifier. Type</ccts:DataType>
-            </ccts:Component>
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
       <xsd:element ref="cbc:Name" minOccurs="0" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            <ccts:Component>
-              <ccts:ComponentType>BBIE</ccts:ComponentType>
-              <ccts:DictionaryEntryName>Extension. Name</ccts:DictionaryEntryName>
-              <ccts:Version/>
-              <ccts:Definition>A name for the Extension assigned by the creator of the extension.</ccts:Definition>
-              <ccts:Cardinality>0..1</ccts:Cardinality>
-              <ccts:ObjectClass>Extension</ccts:ObjectClass>
-              <ccts:PropertyTerm>Name</ccts:PropertyTerm>
-              <ccts:RepresentationTerm>Name</ccts:RepresentationTerm>
-              <ccts:DataType>Name. Type</ccts:DataType>
-            </ccts:Component>
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
       <xsd:element ref="ExtensionAgencyID" minOccurs="0" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            An agency that maintains one or more Extensions.
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
       <xsd:element ref="ExtensionAgencyName" minOccurs="0" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            The name of the agency that maintains the Extension.
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
       <xsd:element ref="ExtensionVersionID" minOccurs="0" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            The version of the Extension.
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
       <xsd:element ref="ExtensionAgencyURI" minOccurs="0" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            A URI for the Agency that maintains the Extension.
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
       <xsd:element ref="ExtensionURI" minOccurs="0" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            A URI for the Extension.
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
       <xsd:element ref="ExtensionReasonCode" minOccurs="0" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            A code for reason the Extension is being included.
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
       <xsd:element ref="ExtensionReason" minOccurs="0" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            A description of the reason for the Extension.
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
       <xsd:element ref="ExtensionContent" minOccurs="1" maxOccurs="1">
-        <xsd:annotation>
-          <xsd:documentation>
-            The definition of the extension content.
-          </xsd:documentation>
-        </xsd:annotation>
       </xsd:element>
     </xsd:sequence>
   </xsd:complexType>

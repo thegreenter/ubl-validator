@@ -18,9 +18,6 @@
 	<!-- ===== Root Element ===== -->
 	<xsd:element name="Retention" type="RetentionType"/>
 	<xsd:complexType name="RetentionType">
-		<xsd:annotation>
-			<xsd:documentation>Retencion</xsd:documentation>
-		</xsd:annotation>
 		<xsd:sequence>
 			<xsd:element ref="ext:UBLExtensions"/>
 			<xsd:element ref="cbc:UBLVersionID"/>

@@ -237,422 +237,60 @@
 	<!-- ===== End Despatch advice elements ===== -->
 	<!-- ===== Aggregate Business Information Entity Type Definitions ===== -->
 	<xsd:complexType name="SummaryDocumentsLineType">
-		<xsd:annotation>
-			<xsd:documentation>
-				<ccts:Component>
-					<ccts:ComponentType>ABIE</ccts:ComponentType>
-					<ccts:DictionaryEntryName>Consolidated Invoice Line Details
-					</ccts:DictionaryEntryName>
-					<ccts:Definition>Information about a Consolidated Invoice Line.
-					</ccts:Definition>
-					<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-				</ccts:Component>
-			</xsd:documentation>
-		</xsd:annotation>
 		<xsd:sequence>
 			<xsd:element ref="cbc:LineID">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Identifier
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Identifies the Consolidated Invoice Line.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-							<ccts:DataType>Identifier. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:DocumentTypeCode">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Type Code.
-								Code
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Code specifying the type of the Invoice.
-							</ccts:Definition>
-							<ccts:Cardinality>0..1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Consolidated Invoice Line Type Code
-							</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Code</ccts:RepresentationTerm>
-							<ccts:DataType>Code. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:ID" minOccurs="0" maxOccurs="1">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Type Code.
-								Code
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="DocumentSerialID" minOccurs="0" maxOccurs="1">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Billing
-								Payment
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="StartDocumentNumberID" minOccurs="0" maxOccurs="1">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Billing
-								Payment
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="EndDocumentNumberID" minOccurs="0" maxOccurs="1">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line End Invoice
-								Number
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to End Invoice Number.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>End Invoice Number</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cac:AccountingCustomerParty" minOccurs="0" maxOccurs="1">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Invoice. Accounting_ Customer Party. Customer Party</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to the Accounting Customer Party.</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Invoice</ccts:ObjectClass>
-							<ccts:PropertyTermQualifier>Accounting</ccts:PropertyTermQualifier>
-							<ccts:PropertyTerm>Customer Party</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Customer Party</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cac:BillingReference" minOccurs="0" maxOccurs="1">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Credit or Debit Note. Billing Reference</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Reference.</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Credit Note</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Reference</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Billing Reference</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="SUNATPerceptionSummaryDocumentReference" minOccurs="0" maxOccurs="1">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ABIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Perception Details
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Information about a Consolidated Perception Line.
-							</ccts:Definition>
-							<ccts:ObjectClass>Consolidated Perception Line</ccts:ObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cac:Status" minOccurs="0" maxOccurs="1">
 			</xsd:element>
 			<xsd:element ref="TotalAmount">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Type Code.
-								Code
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Code specifying the type of the Invoice.
-							</ccts:Definition>
-							<ccts:Cardinality>0..1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Consolidated Invoice Line Type Code
-							</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Code</ccts:RepresentationTerm>
-							<ccts:DataType>Code. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="BillingPayment" minOccurs="0"
 				maxOccurs="unbounded">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Billing
-								Payment
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cac:AllowanceCharge" minOccurs="0"
 				maxOccurs="unbounded">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Allowance
-								Charge
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Allowance Charge.
-							</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Allowance Charge</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Allowance Charge
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cac:TaxTotal" minOccurs="0" maxOccurs="unbounded">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Tax Total
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Tax Total.</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Tax Total</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Tax Total
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 		</xsd:sequence>
 	</xsd:complexType>
 	<xsd:complexType name="VoidedDocumentsLineType">
-		<xsd:annotation>
-			<xsd:documentation>
-				<ccts:Component>
-					<ccts:ComponentType>ABIE</ccts:ComponentType>
-					<ccts:DictionaryEntryName>Consolidated Invoice Line Details
-					</ccts:DictionaryEntryName>
-					<ccts:Definition>Information about a Consolidated Invoice Line.
-					</ccts:Definition>
-					<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-				</ccts:Component>
-			</xsd:documentation>
-		</xsd:annotation>
 		<xsd:sequence>
 			<xsd:element ref="cbc:LineID">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Identifier
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Identifies the Consolidated Invoice Line.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-							<ccts:DataType>Identifier. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:DocumentTypeCode">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Type Code.
-								Code
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Code specifying the type of the Invoice.
-							</ccts:Definition>
-							<ccts:Cardinality>0..1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Consolidated Invoice Line Type Code
-							</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Code</ccts:RepresentationTerm>
-							<ccts:DataType>Code. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="DocumentSerialID">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Billing
-								Payment
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="DocumentNumberID">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Billing
-								Payment
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="VoidReasonDescription">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Voided Document Line Void Reason
-								Description
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Void Reason.</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Voided Document Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Voided Document</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Voided Document Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 		</xsd:sequence>
 	</xsd:complexType>
 	<xsd:complexType name="AdditionalInformationType">
-		<xsd:annotation>
-			<xsd:documentation>
-				<ccts:Component>
-					<ccts:ComponentType>ABIE</ccts:ComponentType>
-					<ccts:DictionaryEntryName>Consolidated Invoice Line Details
-					</ccts:DictionaryEntryName>
-					<ccts:Definition>Information about a Consolidated Invoice Line.
-					</ccts:Definition>
-					<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-				</ccts:Component>
-			</xsd:documentation>
-		</xsd:annotation>
 		<xsd:sequence>
 			<xsd:element ref="AdditionalMonetaryTotal" minOccurs="0"
 				maxOccurs="unbounded">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Identifier
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Identifies the Consolidated Invoice Line.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-							<ccts:DataType>Identifier. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="AdditionalProperty" minOccurs="0"
 				maxOccurs="unbounded">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Type Code.
-								Code
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Code specifying the type of the Invoice.
-							</ccts:Definition>
-							<ccts:Cardinality>0..1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Consolidated Invoice Line Type Code
-							</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Code</ccts:RepresentationTerm>
-							<ccts:DataType>Code. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="SUNATTransaction" minOccurs="0"
 				maxOccurs="1" />
@@ -665,201 +303,28 @@
 		</xsd:sequence>
 	</xsd:complexType>
 	<xsd:complexType name="AdditionalMonetaryTotalType">
-		<xsd:annotation>
-			<xsd:documentation>
-				<ccts:Component>
-					<ccts:ComponentType>ABIE</ccts:ComponentType>
-					<ccts:DictionaryEntryName>Consolidated Invoice Line Details
-					</ccts:DictionaryEntryName>
-					<ccts:Definition>Information about a Consolidated Invoice Line.
-					</ccts:Definition>
-					<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-				</ccts:Component>
-			</xsd:documentation>
-		</xsd:annotation>
 		<xsd:sequence>
 			<xsd:element ref="cbc:ID">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Billing
-								Payment
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:Name" minOccurs="0">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Allowance
-								Charge
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Allowance Charge.
-							</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Allowance Charge</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Allowance Charge
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="ReferenceAmount" minOccurs="0">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Billing
-								Payment
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:PayableAmount">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Billing
-								Payment
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:Percent" minOccurs="0">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Allowance
-								Charge
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Allowance Charge.
-							</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Allowance Charge</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Allowance Charge
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="TotalAmount" minOccurs="0">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Tax Total
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Tax Total.</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Tax Total</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Tax Total
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 		</xsd:sequence>
 	</xsd:complexType>
 	<xsd:complexType name="AdditionalPropertyType">
-		<xsd:annotation>
-			<xsd:documentation>
-				<ccts:Component>
-					<ccts:ComponentType>ABIE</ccts:ComponentType>
-					<ccts:DictionaryEntryName>Consolidated Invoice Line Details
-					</ccts:DictionaryEntryName>
-					<ccts:Definition>Information about a Consolidated Invoice Line.
-					</ccts:Definition>
-					<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-				</ccts:Component>
-			</xsd:documentation>
-		</xsd:annotation>
 		<xsd:sequence>
 			<xsd:element ref="cbc:ID">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line Billing
-								Payment
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Billing Payment.
-							</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Billing Payment</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Consolidated Invoice Line
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:Name" minOccurs="0">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Allowance
-								Charge
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Allowance Charge.
-							</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Allowance Charge</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Allowance Charge
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:Value">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>ASBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Consolidated Invoice Line. Tax Total
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>An association to Tax Total.</ccts:Definition>
-							<ccts:Cardinality>0..n</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Tax Total</ccts:PropertyTerm>
-							<ccts:AssociatedObjectClass>Tax Total
-							</ccts:AssociatedObjectClass>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 		</xsd:sequence>
 	</xsd:complexType>
@@ -882,108 +347,16 @@
 	
 	
 	<xsd:complexType name="SUNATPerceptionSummaryDocumentReferenceType">
-		<xsd:annotation>
-			<xsd:documentation>
-				<ccts:Component>
-					<ccts:ComponentType>ABIE</ccts:ComponentType>
-					<ccts:DictionaryEntryName>Consolidated Invoice Line Details PerceptionInformation
-					</ccts:DictionaryEntryName>
-					<ccts:Definition>Information about a Consolidated Invoice Line.
-					</ccts:Definition>
-					<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-				</ccts:Component>
-			</xsd:documentation>
-		</xsd:annotation>
 		<xsd:sequence>	
 			<xsd:element ref="SUNATPerceptionSystemCode">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Regimen de percepcion
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Identifies the Consolidated Invoice Line.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-							<ccts:DataType>Identifier. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="SUNATPerceptionPercent">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Tasa de percepcion
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Identifies the Consolidated Invoice Line.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-							<ccts:DataType>Identifier. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:TotalInvoiceAmount">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Monto total de la percepcion
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Identifies the Consolidated Invoice Line.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-							<ccts:DataType>Identifier. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="SUNATTotalCashed">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Monto total a cobrar incluida la percepcion
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Identifies the Consolidated Invoice Line.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-							<ccts:DataType>Identifier. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 			<xsd:element ref="cbc:TaxableAmount">
-				<xsd:annotation>
-					<xsd:documentation>
-						<ccts:Component>
-							<ccts:ComponentType>BBIE</ccts:ComponentType>
-							<ccts:DictionaryEntryName>Base imponible percepcion
-							</ccts:DictionaryEntryName>
-							<ccts:Definition>Identifies the Consolidated Invoice Line.
-							</ccts:Definition>
-							<ccts:Cardinality>1</ccts:Cardinality>
-							<ccts:ObjectClass>Consolidated Invoice Line</ccts:ObjectClass>
-							<ccts:PropertyTerm>Identifier</ccts:PropertyTerm>
-							<ccts:RepresentationTerm>Identifier</ccts:RepresentationTerm>
-							<ccts:DataType>Identifier. Type</ccts:DataType>
-						</ccts:Component>
-					</xsd:documentation>
-				</xsd:annotation>
 			</xsd:element>
 		</xsd:sequence>
 	</xsd:complexType>
